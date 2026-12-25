@@ -1,0 +1,10 @@
+node_modules
+.next
+*.log
+tsconfig.tsbuildinfo
+__pycache__/
+*.pyc
+uploads/
+proof/
+.env
+.env.*

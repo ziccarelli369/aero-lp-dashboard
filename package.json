@@ -1,0 +1,27 @@
+{
+  "name": "aero-lp-dashboard",
+  "private": false,
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "tsx --test test/bollinger.test.ts test/self-contained.test.ts test/theme-contrast.test.ts test/harness.test.ts test/usd.test.ts test/price-format.test.ts test/saved-pools.test.ts test/gecko.test.ts test/build.test.ts test/simulator.test.ts test/position-matrix.test.ts test/simulate-cache.test.ts test/aero-brand.test.ts test/sim-range.test.ts test/timeframes.test.ts",
+    "verify": "npm run build && tsx scripts/verify-ui.mjs"
+  },
+  "dependencies": {
+    "lightweight-charts": "^5.4.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "playwright": "^1.49.1",
+    "tsx": "^4.19.0",
+    "typescript": "5.9.3"
+  }
+}
